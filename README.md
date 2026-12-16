@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:172554,55:4F46E5,100:22D3EE&amp;height=190&amp;section=header&amp;text=Chaemin&amp;fontSize=54&amp;fontColor=ffffff&amp;fontAlignY=37&amp;desc=WEB%20%C2%B7%20MOBILE&amp;descSize=14&amp;descAlignY=57&amp;descAlign=50" alt="Chaemin · Web & Mobile">
+<img width="100%" src="./chaemin.png" alt="chaemin">
 
 ## 개선하고 성장하는 것을 즐기는 개발자, 유채민입니다.
 

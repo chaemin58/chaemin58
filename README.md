@@ -8,6 +8,16 @@
 - 가천대학교 재학중 (2022.03 ~ )
 - Codeit Sprint 23기 | Web front (2025.12 ~ 2026.06)
 - UMC 11기 | Mobile (2026. 09 ~ )
+  
+---
+
+### 🌱 Study Log
+
+꾸준히 학습하고 성장하는 과정을 기록하고 있습니다.
+<p>
+  <a href="https://app.notion.com/p/431f8a7e786b80648755edb3f542a447?source=copy_link"><img src="https://img.shields.io/badge/%EB%A3%A8%ED%8B%B4_%ED%8A%B8%EB%9E%98%EC%BB%A4_%EB%B3%B4%EA%B8%B0_%E2%86%97-242424?style=for-the-badge&amp;logo=notion&amp;logoColor=white" alt="노션 루틴 트래커 보기 ↗" height="32"></a>
+  <a href="https://chxmnxx.tistory.com/"><img src="https://img.shields.io/badge/%EA%B0%9C%EB%B0%9C_%EB%B8%94%EB%A1%9C%EA%B7%B8_%EC%9D%BD%EA%B8%B0_%E2%86%97-EB4A13?style=for-the-badge&amp;logo=tistory&amp;logoColor=white" alt="티스토리 개발 블로그 읽기 ↗" height="32"></a>
+</p>
 
 ---
 

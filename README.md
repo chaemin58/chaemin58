@@ -1,4 +1,4 @@
-<img width="100%" src="./chaemin.png" alt="chaemin">
+<img width="100%" src="./chaemin.gif" alt="chaemin">
 
 ## 개선하고 성장하는 것을 즐기는 개발자, 유채민입니다.
 
